@@ -42,6 +42,7 @@ gegenstandslos und entfällt).
 - @BACKLOG.md — **zuerst lesen**: enthält letzten Stand und wo weitermachen
 - @README.md — Projektübersicht und Setup
 - @CHANGELOG.md — Versionshistorie und aktuelle Änderungen
+- @~/git_repos/dev-notes/STANDARDS-BETRIEB.md — Deployment, Betrieb und §3a (Projekte mit laufenden Instanzen)
 - @~/git_repos/dev-notes/STANDARDS.md — verbindlicher, projektübergreifender Arbeitsablauf
   (Hub-Regelwerk; externer Import außerhalb dieses Projekts — Claude Code zeigt beim allerersten
   Laden einen einmaligen Genehmigungsdialog, danach automatisch)
